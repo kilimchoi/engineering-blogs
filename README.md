@@ -528,6 +528,7 @@
 * Stack Abuse http://www.stackabuse.com/
 * Stanko Tadić https://muffinman.io
 * Stefan Parker http://codebeforethehorse.tumblr.com/
+* Stefan Pilz https://stefanpilz.ltd/en/blog
 * Stephen Colebourne http://blog.joda.org/
 * Steve Bellovin https://www.cs.columbia.edu/~smb/blog/control/
 * Steve Yegge https://steve-yegge.blogspot.com/
