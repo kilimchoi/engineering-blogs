@@ -609,6 +609,8 @@
 
 You can find an opml file to import rss feeds here: [engineering_blogs.opml](./engineering_blogs.opml)
 
+For feeds by topic, [The Curious Engineer](https://curiousengineer.eu/feeds/) indexes about 12,400 tech blogs, with full archives where available, and has an OPML file for each of its 88 categories (C++, Rust, databases, security, retro computing...).
+
 # Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
